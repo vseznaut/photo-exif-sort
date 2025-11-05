@@ -1,0 +1,10 @@
+# Python dependencies for photo-exif-sort
+
+# Image processing and EXIF data extraction
+Pillow>=10.0.0
+
+# HTTP requests for Yandex API
+requests>=2.31.0
+
+# MySQL database connector
+mysql-connector-python>=8.0.33
